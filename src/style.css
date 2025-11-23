@@ -1,0 +1,199 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  flex-direction: row-reverse;
+  min-height: 100vh;
+}
+
+/* Right (image) */
+.image-section {
+  flex: 1;
+  background-image: url("../public/images/bg_1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Left (form) */
+.form-section {
+  flex: 1;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.content-box {
+  width: 100%;
+  max-width: 60%;
+}
+.gender-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+/* Floating label inside input */
+.form-group {
+  position: relative;
+  margin-bottom: 0; /* حذف فاصله میان فیلدها */
+}
+
+.form-group input {
+  width: 100%;
+  padding: 25px 10px 10px 10px;
+  font-size: 17px;              /* بزرگ‌تر شد */
+  color: #222;
+  border: 1px solid #dcdcdc;
+  background: transparent;
+  outline: none;
+}
+
+/* گرد کردن گوشه‌ها خاص */
+.input-top {
+  border-radius: 8px 8px 0 0;   /* فقط بالاها گرد */
+  border-bottom: none;          /* چسبیده به فیلد بعدی */
+}
+.input-bottom {
+  border-radius: 0 0 8px 8px;   /* فقط پایین‌ها گرد */
+}
+.input {
+  border-radius: 0;
+  border-bottom: none;
+}
+
+/* متن لیبل مثل placeholder، فقط پس از تایپ بالا می‌رود */
+.form-group label {
+  position: absolute;
+  left: 12px;
+  top: 22px;                    /* داخل کادر، هم‌ارتفاع متن اولیه */
+  color: #999;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.25s ease all;
+}
+
+/* حرکت لیبل فقط بعد از شروع تایپ */
+input:not(:placeholder-shown) + label {
+  top: 5px;
+  font-size: 13px;
+  color: #2260b9;
+  background: #fff;
+  padding: 0 5px;
+}
+
+/* چک‌باکس زیر فیلدها */
+.extra-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #555;
+  margin: 20px 0 25px 0;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.extra-line a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn.login { background-color: #007bff; }
+.btn.facebook { background-color: #3b5998; }
+.btn.twitter { background-color: #1da1f2; }
+.btn.google { background-color: #db4437; }
+.btn:hover { opacity: 0.9; }
+
+.divider {
+  text-align: center;
+  color: #999;
+  margin: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+  .image-section {
+    height: 40vh;
+  }
+  .form-section {
+    padding: 40px 20px;
+  }
+  .content-box {
+    max-width: 100%;
+    text-align: center;
+  }
+}
+
+.gender-dropdown {
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  margin: 10px 0;
+  /* margin: 20px; */
+}
+
+.gender-dropdown label {
+  font-weight: bold;
+  margin-right: 10px;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gender-dropdown select {
+  width: 100%;
+  background-color: #f8f8f8;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 15px;
+  color: #333;
+  appearance: none; /* removes default OS arrow */
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gender-dropdown select:hover {
+  border-color: #007bff;
+}
+
+.gender-dropdown select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px #007bff55;
+}
+
