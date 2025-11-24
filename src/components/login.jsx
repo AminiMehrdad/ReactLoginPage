@@ -1,17 +1,17 @@
-import React, { useState } from 'react';
-import FormWrapper from './formWrapper';
+// import React, { useState } from 'react';
+// import FormWrapper from './formWrapper';
 
-const Login = () => {
-    const [singin, setSingin] = useState(true)
+// const Login = () => {
+//     const [singin, setSingin] = useState(true)
    
-    return (
-        <div className="container">
-            <div className="image-section"></div>
-            <FormWrapper singin={singin} setSingin={setSingin}
-            />
+//     return (
+//         <div className="container">
+//             <div className="image-section"></div>
+//             <FormWrapper singin={singin} setSingin={setSingin}
+//             />
 
-        </div>
-    );
-};
+//         </div>
+//     );
+// };
 
-export default Login;
+// export default Login;
