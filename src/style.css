@@ -3,10 +3,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", sans-serif;
 }
 
-body, html {
+body,
+html {
   height: 100%;
 }
 
@@ -55,7 +56,7 @@ body, html {
 .form-group input {
   width: 100%;
   padding: 25px 10px 10px 10px;
-  font-size: 17px;              /* بزرگ‌تر شد */
+  font-size: 17px; /* بزرگ‌تر شد */
   color: #222;
   border: 1px solid #dcdcdc;
   background: transparent;
@@ -64,11 +65,12 @@ body, html {
 
 /* گرد کردن گوشه‌ها خاص */
 .input-top {
-  border-radius: 8px 8px 0 0;   /* فقط بالاها گرد */
-  border-bottom: none;          /* چسبیده به فیلد بعدی */
+  border-radius: 8px 8px 0 0; /* فقط بالاها گرد */
+  border-bottom: none; /* چسبیده به فیلد بعدی */
 }
 .input-bottom {
-  border-radius: 0 0 8px 8px;   /* فقط پایین‌ها گرد */
+  border-radius: 0 0 8px 8px; /* فقط پایین‌ها گرد */
+  margin-bottom: 10px;
 }
 .input {
   border-radius: 0;
@@ -79,7 +81,7 @@ body, html {
 .form-group label {
   position: absolute;
   left: 12px;
-  top: 22px;                    /* داخل کادر، هم‌ارتفاع متن اولیه */
+  top: 22px; /* داخل کادر، هم‌ارتفاع متن اولیه */
   color: #999;
   font-size: 16px;
   pointer-events: none;
@@ -129,11 +131,21 @@ input:not(:placeholder-shown) + label {
   font-weight: bold;
   transition: 0.3s;
 }
-.btn.login { background-color: #007bff; }
-.btn.facebook { background-color: #3b5998; }
-.btn.twitter { background-color: #1da1f2; }
-.btn.google { background-color: #db4437; }
-.btn:hover { opacity: 0.9; }
+.btn.login {
+  background-color: #007bff;
+}
+.btn.facebook {
+  background-color: #3b5998;
+}
+.btn.twitter {
+  background-color: #1da1f2;
+}
+.btn.google {
+  background-color: #db4437;
+}
+.btn:hover {
+  opacity: 0.9;
+}
 
 .divider {
   text-align: center;
@@ -196,4 +208,3 @@ input:not(:placeholder-shown) + label {
   border-color: #007bff;
   box-shadow: 0 0 4px #007bff55;
 }
-

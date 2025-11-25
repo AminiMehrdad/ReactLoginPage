@@ -1,6 +1,6 @@
 import React from 'react';
 import InputForm from './inputForm';
-import createElementByType from './createOption';
+import CreateElementByType from './createOption';
 import Button from './button';
 
 const FormComponent = ({buttonsProperty, inputProperty, componentType, setGender}) => {
@@ -17,7 +17,7 @@ const FormComponent = ({buttonsProperty, inputProperty, componentType, setGender
                     />
                 ))
             }
-            < createElementByType componentType={componentType} setGender={setGender}/>
+            < CreateElementByType componentType={componentType} setGender={setGender}/>
 
             {
                 buttonsProperty.map( data => (
